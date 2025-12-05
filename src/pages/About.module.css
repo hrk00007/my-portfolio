@@ -1,0 +1,34 @@
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 8px 12px;
+}
+.bio {
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+.interestsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.recomRow {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 28px;
+  align-items: flex-start;
+}
+@media (max-width: 900px) {
+  .interestsGrid { grid-template-columns: 1fr; }
+  .container { padding: 12px; }
+  .recomRow { flex-direction: column; }
+}
+
+.container {
+  padding: 8px 0; /* spacing now comes from MainCard */
+  max-width: 100%;
+  margin: 0;
+}
+

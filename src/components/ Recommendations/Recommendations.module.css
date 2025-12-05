@@ -1,0 +1,46 @@
+/* horizontal scroller */
+/* force the visible area to be the main content width so cards overflow */
+.scrollArea {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+
+  /* ADD THESE TWO LINES */
+  max-width: 1280px;    /* match your main content width (adjust if different) */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.scrollArea::-webkit-scrollbar { display:none; }
+
+/* each slide contains one RecommendationCard (card has fixed width 480px) */
+.slide { flex: 0 0 auto; }
+
+/* progress track and thumb */
+.progressWrap { margin-top: 14px; display:flex; justify-content:center; padding-bottom: 8px; }
+.progressTrack {
+  width: 72%;
+  height: 10px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 999px;
+  position: relative;
+  overflow: hidden;
+}
+.progressThumb {
+  position: absolute;
+  top:0;
+  left:0;
+  height:100%;
+  width: 80px; /* JS will override width in px */
+  background: var(--accent);
+  border-radius: 999px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.35);
+  transform: translateX(0px);
+  transition: transform 120ms linear;
+  touch-action: none; /* allow pointer dragging */
+}
+
+/* helper to hide scrollbar (if needed on other browsers) */
+.hide-scrollbar::-webkit-scrollbar { display:none; }
+.hide-scrollbar { -ms-overflow-style:none; scrollbar-width:none; }

@@ -1,0 +1,154 @@
+/* Sidebar.module.css */
+
+.container {
+  position: sticky;
+  top: 1.5rem; /* 24px */
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem; /* 20px */
+  box-sizing: border-box;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 1.25rem; /* 20px */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+/* header row */
+.header {
+  display: flex;
+  gap: 1rem; /* 16px */
+  align-items: center;
+}
+
+.avatarWrap {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #3b3b3b, #2b2b2b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatarPlaceholder {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.avatarImage {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.titleWrap {
+  min-width: 0;
+}
+
+.name {
+  font-size: 1.125rem; /* 18px */
+  font-weight: 700;
+  margin: 0;
+  color: white;
+  line-height: 1.05;
+}
+
+.role {
+  font-size: 0.875rem; /* 14px */
+  color: var(--muted);
+  margin: 0.125rem 0 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Tagline pill */
+.tagline {
+  margin-top: 0.75rem;
+  display: inline-block;
+  background: var(--surface);
+  color: var(--accent);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.8125rem;
+}
+
+/* contact/info list */
+.info {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-top: 1px solid rgba(255,255,255,0.03);
+  padding-top: 0.75rem;
+}
+
+.infoLink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.infoLink:hover { color: white; }
+
+.icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  color: var(--muted);
+}
+
+/* Quick links card */
+.quickLinks {
+  padding-top: 0.875rem;
+}
+
+.quickTitle {
+  margin: 0 0 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.linkItem {
+  display: inline-flex;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background: rgba(255,255,255,0.02);
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.linkItem:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+.linkIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  color: var(--muted);
+}
